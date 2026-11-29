@@ -14,7 +14,7 @@ app.get("/health",(req,res)=>{
 
 app.get("/data",(req,res)=>{
     res.status(200).json({
-        message:"Data is on V1"
+        message:"Data is on V1 and uploaded on ec2"
     })
 })
 
